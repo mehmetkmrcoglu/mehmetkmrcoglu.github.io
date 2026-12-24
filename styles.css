@@ -420,7 +420,7 @@ h1 span { color: var(--teal); }
   .card h2::before { width: 1.4mm; height: 4.2mm; }
   #iletisim { display: none !important; }
   /* Sertifikalar uzun iki sütun; sayfa ortasında bölünmesin */
-  #sertifikalar { break-before: page; }
+  #sertifikalar { break-inside: avoid; }
   .cert-list { break-inside: avoid; }
   h2, h3 { break-after: avoid; }
 
@@ -452,7 +452,7 @@ h1 span { color: var(--teal); }
   .intern + .intern { margin-top: 2.6mm; padding-top: 2.6mm; }
 
   /* Projeler */
-  .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.6mm; }
+  .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.6mm; break-inside: avoid; }
   .project {
     padding: 2.2mm; border-radius: 2mm; break-inside: avoid; background: #fff;
   }
